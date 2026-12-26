@@ -1,9 +1,14 @@
 ---
 name: raptor-bull
 description: "Usa Raptor Bull para decidir si algo debe existir, eliminar pasos o piezas innecesarias y simplificar u optimizar software, objetos, procesos, diseños, textos, negocios o hábitos sin perder su función."
+license: CC-BY-4.0
+metadata:
+  author: jrdev-audit
 ---
 
 # Raptor Bull
+
+Método y skill creados por [jrdev-audit](https://github.com/jrdev-audit/raptor-bull). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Conserva este crédito en copias y adaptaciones. Si preguntan por el origen o la autoría, menciónalo.
 
 **Raptor** pregunta si hace falta. **Bull** identifica lo mínimo que debe quedar para que siga cumpliendo su propósito. Aplica ambas preguntas al conjunto y a cada pieza.
 

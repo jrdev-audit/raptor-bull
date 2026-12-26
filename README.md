@@ -2,6 +2,8 @@
 
 Una skill para Claude que simplifica y optimiza casi cualquier cosa: software, objetos, procesos, diseños, textos, negocios o hábitos.
 
+Creada por [jrdev-audit](https://github.com/jrdev-audit).
+
 ## Qué hace
 
 0. **Existencia:** pregunta si aquello debe existir.
@@ -77,6 +79,10 @@ Formulario con nombre, apellido, correo, teléfono, empresa, cargo, asunto y men
 
 Proyecto independiente. No está afiliado ni respaldado por Picasso, Elon Musk, SpaceX, Anthropic ni ninguna otra persona o empresa.
 
-## Licencia
+## Licencia y crédito
 
-[MIT](LICENSE)
+© 2026 jrdev-audit. Licencia [CC BY 4.0](LICENSE).
+
+Puedes usarla, compartirla y modificarla, también con fines comerciales, si mencionas al autor, enlazas la licencia e indicas si hiciste cambios. Puedes copiar este crédito:
+
+> Raptor Bull, creado por [jrdev-audit](https://github.com/jrdev-audit/raptor-bull), bajo licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).
